@@ -1,0 +1,492 @@
+ - EXFEL modulepath enabled
+Thu Mar 5 02:13:49 PM CET 2026
+200
+[max-wn078.desy.de:2731791] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731780] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731779] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731788] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731796] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731781] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731778] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731806] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731800] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731799] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731795] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731803] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731802] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731786] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731794] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731798] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731797] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731807] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731804] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731805] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731809] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731808] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731787] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731784] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731785] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731801] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731790] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731782] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731783] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731793] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731792] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731789] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731791] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731791] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731780] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731780] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731778] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731791] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731796] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731778] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731796] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731780] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731778] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731796] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731781] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731799] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731800] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731781] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731799] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731800] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731802] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731803] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731795] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731781] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731786] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731802] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731803] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731800] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731799] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731798] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731795] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731797] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731786] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731798] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731805] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731797] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731805] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731809] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731795] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731803] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731809] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731797] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731798] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731802] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731786] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731805] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731785] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731809] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731785] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731801] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731785] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731801] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731782] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731783] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731801] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731782] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731783] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731793] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731782] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731783] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731793] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731793] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731779] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731779] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731788] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731788] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731779] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731788] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731806] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731806] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731794] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731806] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731794] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731804] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731808] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731807] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731794] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731804] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731807] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731808] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731804] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731808] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731807] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731790] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731792] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731787] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731784] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731789] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731790] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731792] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731787] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731784] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731789] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731790] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731792] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731784] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731787] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn078.desy.de:2731789] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+calc_powder.py
+Running MPI with 32 rank(s).
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_powder.py", line 77, in <module>
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 2126, in open_run
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+    dc = RunDirectory(
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+    files = [f for f in os.listdir(path)
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    dc = RunDirectory(
+         ^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1975, in RunDirectory
+    files = [f for f in os.listdir(path)
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+    files = [f for f in os.listdir(path)
+                        ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/gpfs/exfel/exp/SPB/202501/p007596/proc/r0200'
+--------------------------------------------------------------------------
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-max-wn078-2731770@1,31] Exit code:    1
+--------------------------------------------------------------------------
+Thu Mar 5 02:14:00 PM CET 2026

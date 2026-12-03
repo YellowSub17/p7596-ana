@@ -1,0 +1,469 @@
+ - EXFEL modulepath enabled
+Fri Feb 13 02:10:20 PM CET 2026
+231
+[max-wn048.desy.de:865592] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865591] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865599] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865605] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865598] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865584] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865590] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865596] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865603] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865617] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865593] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865600] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865587] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865583] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865608] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865609] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865582] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865606] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865616] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865585] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865578] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865592] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865597] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865581] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865592] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865598] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865598] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865598] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865592] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865605] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865605] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865605] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865584] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865584] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865584] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865615] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865610] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865591] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865591] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865591] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865596] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865596] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865604] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865588] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865590] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865599] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865590] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865599] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865609] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865609] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865617] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865596] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865590] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865614] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865599] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865606] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865579] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865609] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865617] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865606] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865603] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865617] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865606] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865593] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865603] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865593] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865600] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865603] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865608] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865600] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865608] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865593] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865608] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865600] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865583] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865583] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865616] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865582] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865616] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865583] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865587] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865582] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865587] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865580] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865616] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865582] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865587] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865613] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865589] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865586] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865601] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865612] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865595] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865602] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865594] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865585] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865597] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865585] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865607] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865597] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865578] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865581] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865578] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865585] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865597] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865581] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865615] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865611] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865578] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865610] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865614] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865604] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865615] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865610] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865581] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865588] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865614] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865604] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865588] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865610] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865615] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865604] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865614] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865588] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865589] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865601] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865612] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865589] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865601] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865612] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865589] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865601] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865612] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865586] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865586] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865586] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865602] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865602] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865602] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865594] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865595] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865595] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865594] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865595] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865594] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865611] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865611] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865611] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865579] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865579] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865579] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865613] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865613] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865613] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865580] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865580] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865580] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865607] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865607] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-wn048.desy.de:865607] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+calc_run_mean.py
+Running MPI with 40 rank(s).
+Calculating average for run 231 with 3001 trains.
+Worker 0  handling 76 trains.
+Rank 0: Generating stack failed.
+	i_train=0, 2316757912: mean calc
+Rank 0: Generating stack failed.
+	i_train=1, 2316757913: mean calc
+Rank 0: Generating stack failed.
+	i_train=2, 2316757914: mean calc
+Rank 0: Generating stack failed.
+	i_train=3, 2316757915: mean calc
+Rank 0: Generating stack failed.
+	i_train=4, 2316757916: mean calc
+Rank 0: Generating stack failed.
+	i_train=5, 2316757917: mean calc
+Rank 0: Generating stack failed.
+	i_train=6, 2316757918: mean calc
+Rank 0: Generating stack failed.
+	i_train=7, 2316757919: mean calc
+Rank 0: Generating stack failed.
+	i_train=8, 2316757920: mean calc
+Rank 0: Generating stack failed.
+	i_train=9, 2316757921: mean calc
+Rank 0: Generating stack failed.
+	i_train=10, 2316757922: mean calc
+Rank 0: Generating stack failed.
+	i_train=11, 2316757923: mean calc
+Rank 0: Generating stack failed.
+	i_train=12, 2316757924: mean calc
+Rank 0: Generating stack failed.
+	i_train=13, 2316757925: mean calc
+Rank 0: Generating stack failed.
+	i_train=14, 2316757926: mean calc
+Rank 0: Generating stack failed.
+	i_train=15, 2316757927: mean calc
+Rank 0: Generating stack failed.
+	i_train=16, 2316757928: mean calc
+Rank 0: Generating stack failed.
+	i_train=17, 2316757929: mean calc
+Rank 0: Generating stack failed.
+	i_train=18, 2316757930: mean calc
+Rank 0: Generating stack failed.
+	i_train=19, 2316757931: mean calc
+Rank 0: Generating stack failed.
+	i_train=20, 2316757932: mean calc
+Rank 0: Generating stack failed.
+	i_train=21, 2316757933: mean calc
+Rank 0: Generating stack failed.
+	i_train=22, 2316757934: mean calc
+Rank 0: Generating stack failed.
+	i_train=23, 2316757935: mean calc
+Rank 0: Generating stack failed.
+	i_train=24, 2316757936: mean calc
+Rank 0: Generating stack failed.
+	i_train=25, 2316757937: mean calc
+Rank 0: Generating stack failed.
+	i_train=26, 2316757938: mean calc
+Rank 0: Generating stack failed.
+	i_train=27, 2316757939: mean calc
+Rank 0: Generating stack failed.
+	i_train=28, 2316757940: mean calc
+Rank 0: Generating stack failed.
+	i_train=29, 2316757941: mean calc
+Rank 0: Generating stack failed.
+	i_train=30, 2316757942: mean calc
+Rank 0: Generating stack failed.
+	i_train=31, 2316757943: mean calc
+Rank 0: Generating stack failed.
+	i_train=32, 2316757944: mean calc
+Rank 0: Generating stack failed.
+	i_train=33, 2316757945: mean calc
+Rank 0: Generating stack failed.
+	i_train=34, 2316757946: mean calc
+Rank 0: Generating stack failed.
+	i_train=35, 2316757947: mean calc
+Rank 0: Generating stack failed.
+	i_train=36, 2316757948: mean calc
+Rank 0: Generating stack failed.
+	i_train=37, 2316757949: mean calc
+Rank 0: Generating stack failed.
+	i_train=38, 2316757950: mean calc
+Rank 0: Generating stack failed.
+	i_train=39, 2316757951: mean calc
+Rank 0: Generating stack failed.
+	i_train=40, 2316757952: mean calc
+Rank 0: Generating stack failed.
+	i_train=41, 2316757953: mean calc
+Rank 0: Generating stack failed.
+	i_train=42, 2316757954: mean calc
+Rank 0: Generating stack failed.
+	i_train=43, 2316757955: mean calc
+Rank 0: Generating stack failed.
+	i_train=44, 2316757956: mean calc
+Rank 0: Generating stack failed.
+	i_train=45, 2316757957: mean calc
+Rank 0: Generating stack failed.
+	i_train=46, 2316757958: mean calc
+Rank 0: Generating stack failed.
+	i_train=47, 2316757959: mean calc
+Rank 0: Generating stack failed.
+	i_train=48, 2316757960: mean calc
+Rank 0: Generating stack failed.
+	i_train=49, 2316757961: mean calc
+Rank 0: Generating stack failed.
+	i_train=50, 2316757962: mean calc
+Rank 0: Generating stack failed.
+	i_train=51, 2316757963: mean calc
+Rank 0: Generating stack failed.
+	i_train=52, 2316757964: mean calc
+Rank 0: Generating stack failed.
+	i_train=53, 2316757965: mean calc
+Rank 0: Generating stack failed.
+	i_train=54, 2316757966: mean calc
+Rank 0: Generating stack failed.
+	i_train=55, 2316757967: mean calc
+Rank 0: Generating stack failed.
+	i_train=56, 2316757968: mean calc
+Rank 0: Generating stack failed.
+	i_train=57, 2316757969: mean calc
+Rank 0: Generating stack failed.
+	i_train=58, 2316757970: mean calc
+Rank 0: Generating stack failed.
+	i_train=59, 2316757971: mean calc
+Rank 0: Generating stack failed.
+	i_train=60, 2316757972: mean calc
+Rank 0: Generating stack failed.
+	i_train=61, 2316757973: mean calc
+Rank 0: Generating stack failed.
+	i_train=62, 2316757974: mean calc
+Rank 0: Generating stack failed.
+	i_train=63, 2316757975: mean calc
+Rank 0: Generating stack failed.
+	i_train=64, 2316757976: mean calc
+Rank 0: Generating stack failed.
+	i_train=65, 2316757977: mean calc
+Rank 0: Generating stack failed.
+	i_train=66, 2316757978: mean calc
+Rank 0: Generating stack failed.
+	i_train=67, 2316757979: mean calc
+Rank 0: Generating stack failed.
+	i_train=68, 2316757980: mean calc
+Rank 0: Generating stack failed.
+	i_train=69, 2316757981: mean calc
+Rank 0: Generating stack failed.
+	i_train=70, 2316757982: mean calc
+Rank 1: Generating stack failed.
+	i_train=0, 2316757988: mean calc
+Rank 0: Generating stack failed.
+	i_train=71, 2316757983: mean calc
+Rank 1: Generating stack failed.
+	i_train=1, 2316757989: mean calc
+Rank 0: Generating stack failed.
+	i_train=72, 2316757984: mean calc
+Rank 1: Generating stack failed.
+	i_train=2, 2316757990: mean calc
+Rank 0: Generating stack failed.
+	i_train=73, 2316757985: mean calc
+Rank 1: Generating stack failed.
+	i_train=3, 2316757991: mean calc
+Rank 0: Generating stack failed.
+	i_train=74, 2316757986: mean calc
+Rank 0: Generating stack failed.
+	i_train=75, 2316757987: mean calc
+Rank 1: Generating stack failed.
+	i_train=4, 2316757992: mean calc
+Rank 1: Generating stack failed.
+	i_train=5, 2316757993: mean calc
+Rank 1: Generating stack failed.
+	i_train=6, 2316757994: mean calc
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 94, in <module>
+Rank 1: Generating stack failed.
+	i_train=7, 2316757995: mean calc
+Rank 1: Generating stack failed.
+	i_train=8, 2316757996: mean calc
+    n_pulses = stack.shape[0]
+               ^^^^^
+NameError: name 'stack' is not defined
+Rank 1: Generating stack failed.
+	i_train=9, 2316757997: mean calc
+Rank 1: Generating stack failed.
+	i_train=10, 2316757998: mean calc
+Rank 1: Generating stack failed.
+	i_train=11, 2316757999: mean calc
+Rank 1: Generating stack failed.
+	i_train=12, 2316758000: mean calc
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:28 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD11-S00003.h5', file descriptor = 64, errno = 13, error message = 'Permission denied', buf = 0x7fffb75b8050, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:28 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD13-S00000.h5', file descriptor = 64, errno = 13, error message = 'Permission denied', buf = 0x7fffd7225b90, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:28 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD11-S00003.h5', file descriptor = 65, errno = 13, error message = 'Permission denied', buf = 0x7ffec8fb22c0, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:30 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD11-S00003.h5', file descriptor = 68, errno = 13, error message = 'Permission denied', buf = 0x7ffd5edfbfd0, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:30 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD11-S00003.h5', file descriptor = 68, errno = 13, error message = 'Permission denied', buf = 0x7ffc4ff86600, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:35 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD13-S00000.h5', file descriptor = 74, errno = 13, error message = 'Permission denied', buf = 0x7ffc0ccc5210, total read size = 8, bytes this sub-read = 8, offset = 0)
+Traceback (most recent call last):
+  File "/gpfs/exfel/u/usr/SPB/202501/p007596/Shared/patricka/p7596-ana/calc_run_mean.py", line 74, in <module>
+    for i_train, (train_id, train_data) in enumerate(worker_sel.trains()):
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1916, in __iter__
+    yield tid, self._assemble_data(tid)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/extra_data/reader.py", line 1907, in _assemble_data
+    ds[first : first + count])
+    ~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_objects.pyx", line 56, in h5py._objects.with_phil.wrapper
+  File "h5py/_objects.pyx", line 57, in h5py._objects.with_phil.wrapper
+  File "/gpfs/exfel/sw/software/euxfel-environment-management/environments/202502/.pixi/envs/default/lib/python3.11/site-packages/h5py/_hl/dataset.py", line 820, in __getitem__
+    return self._fast_reader.read(args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "h5py/_selector.pyx", line 376, in h5py._selector.Reader.read
+PermissionError: [Errno 13] Can't synchronously read data (file read failed: time = Fri Feb 13 14:10:35 2026
+, filename = '/gpfs/exfel/exp/SPB/202501/p007596/raw/r0231/RAW-R0231-AGIPD13-S00000.h5', file descriptor = 74, errno = 13, error message = 'Permission denied', buf = 0x7fff533088c0, total read size = 8, bytes this sub-read = 8, offset = 0)

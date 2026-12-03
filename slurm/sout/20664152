@@ -1,0 +1,29 @@
+ - EXFEL modulepath enabled
+Thu Mar 5 02:57:58 PM CET 2026
+283
+[max-ferrari007.desy.de:2614195] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614194] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614193] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614196] mca_base_component_repository_open: unable to open mca_accelerator_cuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614194] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614195] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614196] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614193] mca_base_component_repository_open: unable to open mca_rcache_rgpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614193] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614196] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614195] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614194] mca_base_component_repository_open: unable to open mca_rcache_gpusm: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614195] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614193] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614196] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+[max-ferrari007.desy.de:2614194] mca_base_component_repository_open: unable to open mca_btl_smcuda: libcuda.so.1: cannot open shared object file: No such file or directory (ignored)
+calc_powder.py
+Running MPI with 4 rank(s).
+Calculating average for run 283 with 10 trains.
+Worker 0: First/Last train id is 2317109014, 2317109016, with 3 trains.
+Worker 2: First/Last train id is 2317109020, 2317109021, with 2 trains.
+Worker 3: First/Last train id is 2317109022, 2317109023, with 2 trains.
+Worker 1: First/Last train id is 2317109017, 2317109019, with 3 trains.
+Loop 0 took 5 seconds.
+Total calculation time: 1.97 minutes
+Thu Mar 5 03:01:31 PM CET 2026
