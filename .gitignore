@@ -1,1 +1,4 @@
-sout/*
+slurm/sout/
+.ipynb_checkpoints/
+slurm/.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
