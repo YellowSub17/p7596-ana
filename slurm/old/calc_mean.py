@@ -276,22 +276,3 @@ if __name__ == '__main__':
             h5out['/high_i/mean_im'] = run_high_i_mean_im
             h5out['/high_i/vari_im'] = run_high_i_vari_im
             h5out['/high_i/n_pulses'] = run_n_high_i_pulses
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

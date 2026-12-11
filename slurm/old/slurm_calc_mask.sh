@@ -10,11 +10,12 @@ source /etc/profile.d/modules.sh
 module purge
 module load exfel exfel-python openmpi-no-python
 
+source ../venv/bin/activate
+
 echo $(date)
 
 echo "$@"
 
-mpirun -n 32 -- python calc_mean.py $@
+python calc_mask.py $@
 
 echo $(date)
-
