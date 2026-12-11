@@ -1,3 +1,5 @@
-module load exfel exfel-python
 
-## import mpi4py
+module purge
+module load exfel exfel-python openmpi-no-python
+
+source ./venv/bin/activate

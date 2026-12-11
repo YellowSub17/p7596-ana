@@ -1,10 +1,13 @@
 #!/bin/bash
-#SBATCH --partition=allcpu
+#SBATCH --partition=upex
 #SBATCH --time=10:00:00
 #SBATCH --output ./sout/%A
-#SBATCH --ntasks=32
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=64
 
 set -e
+set -x
+
 
 unset LD_PRELOAD
 source /etc/profile.d/modules.sh
@@ -16,7 +19,6 @@ source ../venv/bin/activate
 
 echo $(date)
 
-echo "$@"
 mpirun -n "$SLURM_NTASKS" -- python calc_pixel_stats.py "$@"
 python calc_mask.py "$@"
 

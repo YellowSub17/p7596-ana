@@ -1,47 +1,32 @@
-
-
 import h5py
 import numpy as np
 import cnst
 import argparse
 import extra_data
 import extra_geom
-
 import time
-from pyFAI.integrator.azimuthal import AzimuthalIntegrator
-
-
-
 import os
+from pyFAI.integrator.azimuthal import AzimuthalIntegrator
 from mpi4py import MPI
-
-
-
-
 
 
 if __name__ == '__main__':
 
-    t0  = time.perf_counter()
+    t0 = time.perf_counter()
 
     mpi_comm = MPI.COMM_WORLD
     mpi_rank = mpi_comm.Get_rank()
     mpi_size = mpi_comm.Get_size()
 
-    if mpi_rank ==0:
+    if mpi_rank == 0:
         print(f'Running MPI with {mpi_size} rank(s).')
 
-    parser = argparse.ArgumentParser("Calculate the stats of pulses in the run")
-
+    parser = argparse.ArgumentParser("Calculate powder patterns and pulse intensities for every pulse in the run")
     parser.add_argument("run", type=int, help='Run number.')
-    
-
-
     args = parser.parse_args()
 
-
+    # ---- geometry and mask ----------------------------------------------------
     geom = extra_geom.AGIPD_1MGeometry.from_crystfel_geom(cnst.GEOM_FILE)
-
 
     mask_file = f'{cnst.MASK_DIR}/r{args.run:04}_mask.h5'
     if not os.path.exists(mask_file):
@@ -53,174 +38,160 @@ if __name__ == '__main__':
         mask_old = f['/old_im'][()]
 
     bad_pixels = mask_panels | mask_bars | mask_old
-    
-        
-    #stats_path = f'{cnst.PIXEL_STATS_DIR}/r{args.run:04}_pixel_stats.h5'
-    #if not os.path.exists(stats_path):
-    #    raise FileNotFoundError(f'Pixel stats file not found: {stats_path}')
-    
 
+    # ---- run metadata ----------------------------------------------------------
     run_raw = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='raw')
-    sel_raw = run_raw.select('SPB_XTD9_XGM/XGM/DOOCS', require_all=True)
-    
-    dist = ( run_raw.get_run_value('SPB_IRU_AGIPD1M/MOTOR/Z_STEPPER', 'actualPosition') + cnst.DET_OFFSET_MM) /1000
-    
     run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
+
+    #get dist and wavelength, xgm data, image data
+    clen_m = (run_raw.get_run_value('SPB_IRU_AGIPD1M/MOTOR/Z_STEPPER', 'actualPosition') + cnst.DET_OFFSET_MM) / 1000.0
+    wavelength_m = (12.3984 / (cnst.PHOTON_EV * 1e-3)) * 1e-10
+    sel_raw = run_raw.select('SPB_XTD9_XGM/XGM/DOOCS', 'pulseEnergy.photonFlux.value', require_all=True)
+
     sel_proc = run_proc.select('SPB_DET_AGIPD1M-1/DET/*CH0:xtdf', 'image.data', require_all=True)
 
-    run_train_ids = sel_proc.train_ids#[:100]  # TEMPORARY: first 100 trains only
-    n_trains = len(run_train_ids)
+    
+    raw_train_ids = run_raw.train_ids[:]
+    proc_train_ids = run_proc.train_ids[:]
+    
+    n_trains_raw = len(raw_train_ids)
+    n_trains_proc = len(proc_train_ids)
 
     n_pulses_per_train = run_proc.detector_info('SPB_DET_AGIPD1M-1/CORR/0CH0:output')['frames_per_train']
 
     if mpi_rank == 0:
-        print(f'Calculating pulses stats for run {args.run} with {n_trains} trains, {n_pulses_per_train} pulses per train.')
+        print(f'Calculating pulse stats for run {args.run} with {n_trains_raw} raw trains ({n_trains_proc} proc trains), '
+              f'{n_pulses_per_train} pulses per train, clen {clen_m:.4f} m, energy {cnst.PHOTON_EV} eV.')
 
-    worker_train_ids = np.array_split(run_train_ids, mpi_size)[mpi_rank]
+    worker_raw_train_ids = np.array_split(raw_train_ids, mpi_size)[mpi_rank]
+    worker_proc_train_ids = np.intersect1d(worker_raw_train_ids, proc_train_ids)
 
-    # Per-rank accumulators, defined on every rank so the collective calls below always work.
-    
-    #worker_sum_im = np.zeros(cnst.DET_SHAPE)
-    #worker_sumsq_im = np.zeros(cnst.DET_SHAPE)
+    n_worker_trains_raw = len(worker_raw_train_ids)
+    n_worker_trains_proc = len(worker_proc_train_ids)
 
-
-    worker_pulse_inten = np.zeros( (worker_train_ids.size, n_pulses_per_train) )
-
-    
-    worker_powders = []
-    worker_powder_coords = []
-
-
-
+    # ---- pyFAI integrator and q range from the detector edges -----------------
     ai = AzimuthalIntegrator(
             detector=geom.to_pyfai_detector(),
-            dist = dist,
-            wavelength = (12.3984/ (cnst.PHOTON_EV*1e-3)) *1e-10
+            dist=clen_m,
+            wavelength=wavelength_m,
             )
 
+    shape_2d = (16 * 512, 128)
+    bad_2d = bad_pixels.reshape(shape_2d)
+    q_all = ai.array_from_unit(shape=shape_2d, typ='center', unit='q_nm^-1')
+    qmin = float(q_all[~bad_2d].min())
+    qmax = float(q_all[~bad_2d].max())
 
-    if worker_train_ids.size > 0:
+    # ---- per-rank accumulators, defined on every rank so the collectives always work
+    worker_pulse_inten = np.full((n_worker_trains_raw, n_pulses_per_train), np.nan)
+    worker_xgm = np.full(n_worker_trains_raw, np.nan)          # one XGM value per train
+    worker_powders = np.full((n_worker_trains_raw, n_pulses_per_train, 256), np.nan, dtype=np.float32)
+    worker_train_present = np.zeros(n_worker_trains_raw, dtype=bool)
+    worker_qint = None
+
+
+    if n_worker_trains_raw > 0:
 
         try:
-            print(f'Worker {mpi_rank}: First/Last train id is {worker_train_ids[0]}, {worker_train_ids[-1]}, with {len(worker_train_ids)} trains.')
+            if n_worker_trains_proc>0:
+                print(f'Worker {mpi_rank}: First/Last train id is {worker_proc_train_ids[0]}, {worker_proc_train_ids[-1]}, '
+                      f'with {n_worker_trains_proc} trains.')
     
-            worker_sel_proc = sel_proc.select_trains(extra_data.by_id[worker_train_ids])
-            worker_sel_raw = sel_raw.select_trains(extra_data.by_id[worker_train_ids])
-    
-            t_loop0 = time.perf_counter()
-
- 
-            for i_train, (train_id, train_data_proc) in enumerate(worker_sel_proc.trains()):
-        
-        
-                stack = extra_data.stack_detector_data(train_data_proc, 'image.data') #pulses, modules, fast scan, slow scan 
-        
-                pulse_inten = np.nanmean(np.where(bad_pixels, np.nan, stack), axis=(1,2,3))
-                worker_pulse_inten[i_train, :stack.shape[0]] = pulse_inten
-        
-        
-                for i_pulse, pulse in enumerate(stack):
-        
-                    qint, I  = ai.integrate1d(
-                            pulse.reshape(16*512, 128),
-                            npt = 256,
-                            polarization_factor=None,
-                            unit='q_nm^-1',
-                            radial_range = (args.qmin, args.qmax),
-                            mask = bad_pixels.reshape(16*512, 128)
-                            )
-        
-                    
-                    worker_powders.append(I)
-                    worker_powder_coords.append( [train_id, i_pulse] )
-        
-        
-        
-        
-                if mpi_rank==0 and i_train%10==0:
-                    t_loop1 = time.perf_counter() - t_loop0
-                    print(f'Loop {i_train} took {round(t_loop1)} seconds.')
-                    t_loop0 = time.perf_counter()
-        
-            
-            worker_xgm = np.zeros( worker_train_ids.size )
-            for i_train, (train_id, train_data_raw) in enumerate(worker_sel_raw.trains()):
-                xgm_val = train_data_raw['SPB_XTD9_XGM/XGM/DOOCS']['pulseEnergy.photonFlux.value']
-                worker_xgm[i_train] = xgm_val
                 
+               
+    
+                t_loop0 = time.perf_counter()
+                worker_sel_proc = sel_proc.select_trains(extra_data.by_id[worker_proc_train_ids])
+                for train_id, train_data_proc in worker_sel_proc.trains():
+    
+                    i_train = np.searchsorted(worker_raw_train_ids, train_id)
+    
+                    stack = extra_data.stack_detector_data(train_data_proc, 'image.data')  # pulses, modules, fast scan, slow scan
+                    worker_train_present[i_train] = True
+    
+                    pulse_inten = np.nanmean(np.where(bad_pixels, np.nan, stack), axis=(1, 2, 3))
+                    worker_pulse_inten[i_train, :] = pulse_inten
+    
+                    for i_pulse, pulse in enumerate(stack):
+                        res = ai.integrate1d(
+                                pulse.reshape(shape_2d),
+                                npt=256,
+                                polarization_factor=None,
+                                unit='q_nm^-1',
+                                radial_range=(qmin, qmax),
+                                mask=bad_2d,
+                                )
+                        if worker_qint is None:
+                            worker_qint = res.radial
+                        worker_powders[ i_train, i_pulse] = res.intensity
+                        
+                       
+    
+                    if mpi_rank == 0 and i_train % 10 == 0:
+                        t_loop1 = time.perf_counter() - t_loop0
+                        print(f'Loop {i_train} took {round(t_loop1)} seconds.')
+                        t_loop0 = time.perf_counter()
+
+            # XGM is one value per train: store it at the row matching this train's ID
+            worker_sel_raw = sel_raw.select_trains(extra_data.by_id[worker_raw_train_ids])
+            for train_id, train_data_raw in worker_sel_raw.trains():
+                idx = np.searchsorted(worker_raw_train_ids, train_id)
+                xgm_val = train_data_raw['SPB_XTD9_XGM/XGM/DOOCS']['pulseEnergy.photonFlux.value']
+                worker_xgm[idx] = np.asarray(xgm_val).item()
+
         except Exception:
             import traceback
             traceback.print_exc()
             mpi_comm.Abort(1)
 
-####VVVV Help here down
+    else:
+        print(f'Worker {mpi_rank}: no trains assigned, contributing nothing.')
+
+   # ---- each rank writes its own powder block -------------------------------
+    rank_path = f'{cnst.POWDER_DIR}/r{args.run:04}_powder_rank{mpi_rank:03}.h5'
+    with h5py.File(rank_path, 'w') as h5rank:
+        h5rank['/powders'] = worker_powders
+        h5rank['/train_ids'] = worker_raw_train_ids
+
+    # ---- small arrays still go to rank 0 ---------------------------------------
+    run_pulse_inten_gathered = mpi_comm.gather(worker_pulse_inten, root=0)
+    run_xgm_gathered = mpi_comm.gather(worker_xgm, root=0)
+    run_train_present_gathered = mpi_comm.gather(worker_train_present, root=0)
+    qint_gathered = mpi_comm.gather(worker_qint, root=0)
 
     
-    run_powders = [] if mpi_rank ==0 else None
-    run_powder_coords = [] if mpi_rank ==0 else None
+    mpi_comm.Barrier()          # make sure every rank file is closed before rank 0 finishes
 
+    if mpi_rank == 0:
 
+        print('Gather finished. Writing metadata file.')
 
-    run_powders_gathered = mpi_comm.gather(worker_powders, root=0)
-    run_powder_coords_gathered = mpi_comm.gather(worker_powder_coords, root=0)
-
-
-
-
-    if mpi_rank==0:
-
-
-    
-        run_powders = np.concatenate(run_powders_gathered, axis=0)
-
- 
-        run_powder_coords = np.concatenate(run_powder_coords_gathered, axis=0)
-
-
-
+        run_pulse_inten = np.concatenate(run_pulse_inten_gathered, axis=0)
+        run_xgm = np.concatenate(run_xgm_gathered, axis=0)           # shape (n_trains,)
+        run_train_present = np.concatenate(run_train_present_gathered, axis=0) 
+        qint = next(q for q in qint_gathered if q is not None)
 
         t1 = time.perf_counter() - t0
         print(f'Total calculation time: {round(t1/60, 2)} minutes')
 
         with h5py.File(f'{cnst.POWDER_DIR}/r{args.run:04}_powder.h5', 'w') as h5out:
-            
-            h5out['/calc_time'] = round(t1/60,2)
+
+            h5out['/calc_time_min'] = round(t1/60, 2)
 
             h5out['/mask'] = bad_pixels
-
-            h5out['/train_ids'] = run_train_ids
-
-            h5out['/n_pulses_per_train'] = n_pulses_per_train
-            
-            h5out['/run'] = args.run
-
-            h5out['/nq'] = 256
             h5out['/qint'] = qint
+            h5out['/nq'] = 256
+            h5out['/qmin'] = qmin
+            h5out['/qmax'] = qmax
+            h5out['/clen_m'] = clen_m
+            h5out['/energy_ev'] = cnst.PHOTON_EV
 
+            h5out['/pulse_inten'] = run_pulse_inten     # (n_trains, n_pulses_per_train), NaN if no detector data
+            h5out['/xgm'] = run_xgm                     # (n_trains,)
 
-            h5out['/powders'] = run_powders
-
-
-
-            h5out['/powder_coords'] = run_powder_coords
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+            h5out['/train_ids'] = raw_train_ids         # full run axis
+            h5out['/train_present'] = run_train_present       # False where proc has no detector data
+            h5out['/n_pulses_per_train'] = n_pulses_per_train
+            h5out['/n_trains'] = n_trains_raw
+            h5out['/n_trains_present'] = n_trains_proc
+            h5out['/run'] = args.run
