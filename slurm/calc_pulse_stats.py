@@ -190,7 +190,7 @@ if __name__ == '__main__':
             h5out['/xgm'] = run_xgm                     # (n_trains,)
 
             h5out['/raw_train_ids'] = raw_train_ids         # full run axis
-            h5out['/train_in_proc'] = run_train_in_proc       # False where proc has no detector data
+            h5out['/trains_in_proc'] = run_train_in_proc       # False where proc has no detector data
             h5out['/n_pulses_per_train'] = n_pulses_per_train
             h5out['/n_trains_raw'] = n_trains_raw
             h5out['/n_trains_proc'] = n_trains_proc

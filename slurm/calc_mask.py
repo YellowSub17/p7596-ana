@@ -44,9 +44,9 @@ with h5py.File(stats_path, 'r') as f:
     run_mean_im = f['/mean_im'][:]
     run_vari_im = f['/vari_im'][:]
     n_pulses_per_train = int(f['/n_pulses_per_train'][()])
-    n_trains = int(f['/n_trains'][()])
+    n_trains_proc = int(f['/n_trains_proc'][()])
     
-n_pulses = n_pulses_per_train*n_trains
+n_pulses = n_pulses_per_train*n_trains_proc
     
 
 if n_pulses == 0:
