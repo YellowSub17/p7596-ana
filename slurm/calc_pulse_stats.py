@@ -51,8 +51,8 @@ if __name__ == '__main__':
     sel_proc = run_proc.select('SPB_DET_AGIPD1M-1/DET/*CH0:xtdf', 'image.data', require_all=True)
 
     
-    raw_train_ids = run_raw.train_ids[:]
-    proc_train_ids = run_proc.train_ids[:]
+    raw_train_ids = run_raw.train_ids[:100]
+    proc_train_ids = run_proc.train_ids[:100]
     
     n_trains_raw = len(raw_train_ids)
     n_trains_proc = len(proc_train_ids)
@@ -86,7 +86,7 @@ if __name__ == '__main__':
     worker_pulse_inten = np.full((n_worker_trains_raw, n_pulses_per_train), np.nan)
     worker_xgm = np.full(n_worker_trains_raw, np.nan)          # one XGM value per train
     worker_powders = np.full((n_worker_trains_raw, n_pulses_per_train, 256), np.nan, dtype=np.float32)
-    worker_train_present = np.zeros(n_worker_trains_raw, dtype=bool)
+    worker_train_in_proc = np.zeros(n_worker_trains_raw, dtype=bool)
     worker_qint = None
 
 
@@ -107,7 +107,7 @@ if __name__ == '__main__':
                     i_train = np.searchsorted(worker_raw_train_ids, train_id)
     
                     stack = extra_data.stack_detector_data(train_data_proc, 'image.data')  # pulses, modules, fast scan, slow scan
-                    worker_train_present[i_train] = True
+                    worker_train_in_proc[i_train] = True
     
                     pulse_inten = np.nanmean(np.where(bad_pixels, np.nan, stack), axis=(1, 2, 3))
                     worker_pulse_inten[i_train, :] = pulse_inten
@@ -156,7 +156,7 @@ if __name__ == '__main__':
     # ---- small arrays still go to rank 0 ---------------------------------------
     run_pulse_inten_gathered = mpi_comm.gather(worker_pulse_inten, root=0)
     run_xgm_gathered = mpi_comm.gather(worker_xgm, root=0)
-    run_train_present_gathered = mpi_comm.gather(worker_train_present, root=0)
+    run_train_in_proc_gathered = mpi_comm.gather(worker_train_in_proc, root=0)
     qint_gathered = mpi_comm.gather(worker_qint, root=0)
 
     
@@ -168,7 +168,7 @@ if __name__ == '__main__':
 
         run_pulse_inten = np.concatenate(run_pulse_inten_gathered, axis=0)
         run_xgm = np.concatenate(run_xgm_gathered, axis=0)           # shape (n_trains,)
-        run_train_present = np.concatenate(run_train_present_gathered, axis=0) 
+        run_train_in_proc = np.concatenate(run_train_in_proc_gathered, axis=0) 
         qint = next(q for q in qint_gathered if q is not None)
 
         t1 = time.perf_counter() - t0
@@ -184,14 +184,14 @@ if __name__ == '__main__':
             h5out['/qmin'] = qmin
             h5out['/qmax'] = qmax
             h5out['/clen_m'] = clen_m
-            h5out['/energy_ev'] = cnst.PHOTON_EV
+            h5out['/photon_ev'] = cnst.PHOTON_EV
 
             h5out['/pulse_inten'] = run_pulse_inten     # (n_trains, n_pulses_per_train), NaN if no detector data
             h5out['/xgm'] = run_xgm                     # (n_trains,)
 
-            h5out['/train_ids'] = raw_train_ids         # full run axis
-            h5out['/train_present'] = run_train_present       # False where proc has no detector data
+            h5out['/raw_train_ids'] = raw_train_ids         # full run axis
+            h5out['/train_in_proc'] = run_train_in_proc       # False where proc has no detector data
             h5out['/n_pulses_per_train'] = n_pulses_per_train
-            h5out['/n_trains'] = n_trains_raw
-            h5out['/n_trains_present'] = n_trains_proc
+            h5out['/n_trains_raw'] = n_trains_raw
+            h5out['/n_trains_proc'] = n_trains_proc
             h5out['/run'] = args.run

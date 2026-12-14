@@ -16,6 +16,7 @@ if not os.path.exists(stats_path):
 
 if not os.path.exists(f'{cnst.SHARED_MASK_FILE}'):
     panels = np.zeros((16,512,128), dtype=bool)
+    panels[0, :, :] = True
     panels[7, 256:, :64] = True
     panels[6, 448:, :] = True
     panels[6, :127, :64] = True
@@ -42,7 +43,11 @@ if not os.path.exists(f'{cnst.SHARED_MASK_FILE}'):
 with h5py.File(stats_path, 'r') as f:
     run_mean_im = f['/mean_im'][:]
     run_vari_im = f['/vari_im'][:]
-    n_pulses = int(f['/n_pulses'][()])
+    n_pulses_per_train = int(f['/n_pulses_per_train'][()])
+    n_trains = int(f['/n_trains'][()])
+    
+n_pulses = n_pulses_per_train*n_trains
+    
 
 if n_pulses == 0:
     raise RuntimeError(f'Run {args.run}: stats file has no pulses.')
@@ -83,6 +88,5 @@ with h5py.File(f'{cnst.MASK_DIR}/r{args.run:04}_mask.h5', 'w') as f:
     f['/noisy_im'] = noisy
     f['/panels_im'] = h5py.ExternalLink(cnst.SHARED_MASK_FILE, "/panels_im")
     f['/bars_im'] = h5py.ExternalLink(cnst.SHARED_MASK_FILE, "/bars_im")
-    f['/global_im'] = h5py.ExternalLink(cnst.SHARED_MASK_FILE, "/bars_im")
     f['/old_im'] = h5py.ExternalLink(cnst.SHARED_MASK_FILE, "/old_im")
     f['/run'] = args.run

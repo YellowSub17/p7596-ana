@@ -27,7 +27,7 @@ if __name__ == '__main__':
     
     
 
-    run_train_ids = sel_proc.train_ids#[:100]  # TEMPORARY: first 100 trains only
+    run_train_ids = sel_proc.train_ids[:100]  # TEMPORARY: first 100 trains only
     n_trains = len(run_train_ids)
 
     n_pulses_per_train = run_proc.detector_info('SPB_DET_AGIPD1M-1/CORR/0CH0:output')['frames_per_train']
@@ -42,8 +42,7 @@ if __name__ == '__main__':
     worker_sum_im = np.zeros(cnst.DET_SHAPE)
     worker_sumsq_im = np.zeros(cnst.DET_SHAPE)
 
-    worker_n_pulses = 0
-    worker_n_nonfinite = 0
+    
 
   
 
@@ -65,9 +64,7 @@ if __name__ == '__main__':
     
                 worker_sum_im += np.sum( stack, axis=0, dtype=np.float64)
                 worker_sumsq_im += np.sum(np.square(stack, dtype=np.float64), axis=0)
-                worker_n_pulses += stack.shape[0]
-                worker_n_nonfinite += np.count_nonzero(~np.isfinite(stack))
-    
+               
     
     
                 if mpi_rank == 0 and i_train % 10 == 0:
@@ -93,20 +90,16 @@ if __name__ == '__main__':
     mpi_comm.Reduce(worker_sum_im, run_sum_im, op=MPI.SUM, root=0)
     mpi_comm.Reduce(worker_sumsq_im, run_sumsq_im, op=MPI.SUM, root=0)
     
-    n_pulses_total = mpi_comm.reduce(worker_n_pulses, op=MPI.SUM, root=0)
-    n_nonfinite_total = mpi_comm.reduce(worker_n_nonfinite, op=MPI.SUM, root=0)
-    
+   
 
     if mpi_rank == 0:
         # Mean over all pulses in the run, per pixel
         print('Reduction finished. Calculating statistics from run.')
 
-        if n_pulses_total==0:
-            raise RuntimeError(f'Run {args.run}: no pulses were processed.')
-        run_mean_im = run_sum_im / n_pulses_total
+        run_mean_im = run_sum_im / (n_pulses_per_train*n_trains)
 
         # Population variance (ddof=0), clamped to avoid tiny negative values from roundoff
-        run_vari_im = np.maximum(run_sumsq_im / n_pulses_total - run_mean_im ** 2, 0)
+        run_vari_im = np.maximum(run_sumsq_im / (n_pulses_per_train*n_trains) - run_mean_im ** 2, 0)
 
 
         t1 = time.perf_counter() - t0
@@ -119,12 +112,9 @@ if __name__ == '__main__':
             h5out['/sum_im'] = run_sum_im
             h5out['/sumsq_im'] = run_sumsq_im
             h5out['/vari_im'] = run_vari_im
-            h5out['/n_nonfinite'] = n_nonfinite_total
-            
-
+          
             h5out['/train_ids'] = run_train_ids
 
             h5out['/n_pulses_per_train'] = n_pulses_per_train
             h5out['/n_trains'] = n_trains
-            h5out['/n_pulses'] = n_pulses_total
             h5out['/run'] = args.run
