@@ -27,8 +27,8 @@ if __name__ == '__main__':
 
     # Same train selection as calc_pulse_stats.py: the first 100 raw trains (the run axis),
     # and the proc trains among them.
-    raw_train_ids = run_raw.train_ids[:100]  # TEMPORARY: first 100 trains only
-    proc_train_ids = run_proc.train_ids[:100]
+    raw_train_ids = run_raw.train_ids#[:100]  # TEMPORARY: first 100 trains only
+    proc_train_ids = run_proc.train_ids#[:100]
     n_trains_raw = len(raw_train_ids)
     n_trains_proc = len(proc_train_ids)
 

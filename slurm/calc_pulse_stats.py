@@ -51,8 +51,8 @@ if __name__ == '__main__':
     sel_proc = run_proc.select('SPB_DET_AGIPD1M-1/DET/*CH0:xtdf', 'image.data', require_all=True)
 
     
-    raw_train_ids = run_raw.train_ids[:100]
-    proc_train_ids = run_proc.train_ids[:100]
+    raw_train_ids = run_raw.train_ids#[:100]
+    proc_train_ids = run_proc.train_ids#[:100]
     
     n_trains_raw = len(raw_train_ids)
     n_trains_proc = len(proc_train_ids)
