@@ -5,14 +5,14 @@ import h5py
 import numpy as np
 import cnst
 
-parser = argparse.ArgumentParser("Merge per-rank powder files into one powder file")
+parser = argparse.ArgumentParser("Merge per-rank pulse_stats files into one pulse_stats file")
 parser.add_argument("run", type=int, help='Run number.')
 args = parser.parse_args()
 
-prefix = f'{cnst.POWDER_DIR}/r{args.run:04}_powder'
+prefix = f'{cnst.PULSE_STATS_DIR}/r{args.run:04}_pulse_stats'
 rank_files = sorted(glob.glob(f'{prefix}_rank*.h5'))      # zero-padded, so sorts by rank
 if not rank_files:
-    raise FileNotFoundError(f'No per-rank powder files found for run {args.run}')
+    raise FileNotFoundError(f'No per-rank pulse_stats files found for run {args.run}')
 
 counts = []
 n_pulses = None
