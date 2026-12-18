@@ -26,7 +26,6 @@ python calc_mask.py "$@"
 echo $(date)
 
 mpirun -n "$SLURM_NTASKS" -- python calc_pulse_stats.py "$@"
-python merge_powder.py "$@"
 
 
 echo $(date)

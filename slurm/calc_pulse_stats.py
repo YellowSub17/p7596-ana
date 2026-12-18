@@ -1,11 +1,12 @@
 import h5py
+import glob
 import numpy as np
 import cnst, paths
 import argparse
-import extra_data
-import extra_geom
 import time
 import os
+
+import extra_data, extra_geom
 from pyFAI.integrator.azimuthal import AzimuthalIntegrator
 from mpi4py import MPI
 
@@ -205,16 +206,17 @@ if __name__ == '__main__':
             h5out['/run'] = args.run
 
 
-		rank_files = sorted(glob.glob(str(paths.h5_path('pulse_stats', args.run)).replace('.h5', '_rank*.h5')))
-		out_path = paths.h5_path('pulse_stats', args.run)
+		rank_file_paths = str(paths.h5_path('pulse_stats', args.run)).replace('.h5', '_rank*.h5')
+		rank_files = sorted(glob.glob(rank_file_paths))
 		counts = []
 		for fn in rank_files:
 			with h5py.File(fn, 'r') as f:
 				counts.append(f['/powders'].shape[0])
-		n_pulses = h5py.File(rank_files[0], 'r')['/powders'].shape[1]
+
+
 
 		with paths.open_h5('pulse_stats', args.run, mode='a') as out:
-			dpow = out.create_dataset('/powders', shape=(sum(counts), n_pulses, 256), dtype=np.float32)
+			dpow = out.create_dataset('/powders', shape=(sum(counts), n_pulses_per_train, 256), dtype=np.float32)
 			offset = 0
 			for fn, n in zip(rank_files, counts):
 				if n > 0:
