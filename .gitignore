@@ -1,4 +1,10 @@
-slurm/sout/
+
+
+# Jupyter checkpoints, in every directory
 .ipynb_checkpoints/
-slurm/.ipynb_checkpoints/
-notebooks/.ipynb_checkpoints/
+
+# Slurm output directory and everything inside it (relative to this file's location)
+slurm/sout/
+
+# Python bytecode caches, in every directory
+__pycache__/
