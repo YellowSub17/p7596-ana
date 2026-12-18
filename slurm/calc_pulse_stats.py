@@ -203,3 +203,24 @@ if __name__ == '__main__':
             h5out['/n_trains_raw'] = n_trains_raw
             h5out['/n_trains_proc'] = n_trains_proc
             h5out['/run'] = args.run
+
+
+		rank_files = sorted(glob.glob(str(paths.h5_path('pulse_stats', args.run)).replace('.h5', '_rank*.h5')))
+		out_path = paths.h5_path('pulse_stats', args.run)
+		counts = []
+		for fn in rank_files:
+			with h5py.File(fn, 'r') as f:
+				counts.append(f['/powders'].shape[0])
+		n_pulses = h5py.File(rank_files[0], 'r')['/powders'].shape[1]
+
+		with paths.open_h5('pulse_stats', args.run, mode='a') as out:
+			dpow = out.create_dataset('/powders', shape=(sum(counts), n_pulses, 256), dtype=np.float32)
+			offset = 0
+			for fn, n in zip(rank_files, counts):
+				if n > 0:
+					with h5py.File(fn, 'r') as f:
+						dpow[offset:offset + n] = f['/powders'][()]
+				offset += n
+
+		for fn in rank_files:
+			os.remove(fn) 

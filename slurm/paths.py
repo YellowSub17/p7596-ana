@@ -16,7 +16,7 @@ def h5_path(kind, run, suffix=None) -> Path:
         return Path(H5OUT_DIR) / kind / f'r{run:04}_{kind}_{suffix}.h5'
 
 def open_h5(kind, run, suffix=None, mode='r'):
-    path = h5_path(kind, run)
+    path = h5_path(kind, run, suffix=suffix)
     if mode =='r' and not path.exists():
         raise FileNotFoundError(f'No file found: {path}')
     return h5py.File(path, mode)
