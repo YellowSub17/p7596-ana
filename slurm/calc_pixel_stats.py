@@ -1,6 +1,6 @@
 import h5py
 import numpy as np
-import cnst
+import cnst, paths
 import argparse
 import extra_data
 import time
@@ -18,6 +18,7 @@ if __name__ == '__main__':
 
     parser = argparse.ArgumentParser("")
     parser.add_argument("run", type=int, help='Run number.')
+    parser.add_argument("--test", action='store_true', help='Limit to the first 100 trains for testing')
     args = parser.parse_args()
 
 
@@ -25,10 +26,14 @@ if __name__ == '__main__':
     run_proc = extra_data.open_run(proposal=cnst.PROPOSAL_NUM, run=args.run, data='proc')
     sel_proc = run_proc.select('SPB_DET_AGIPD1M-1/DET/*CH0:xtdf', 'image.data', require_all=True)
 
-    # Same train selection as calc_pulse_stats.py: the first 100 raw trains (the run axis),
-    # and the proc trains among them.
-    raw_train_ids = run_raw.train_ids#[:100]  # TEMPORARY: first 100 trains only
-    proc_train_ids = run_proc.train_ids#[:100]
+    if args.test:
+        raw_train_ids = run_raw.train_ids[:100]
+        proc_train_ids = run_proc.train_ids[:100]
+    else:
+        raw_train_ids = run_raw.train_ids
+        proc_train_ids = run_proc.train_ids
+
+
     n_trains_raw = len(raw_train_ids)
     n_trains_proc = len(proc_train_ids)
 
@@ -112,7 +117,7 @@ if __name__ == '__main__':
         t1 = time.perf_counter() - t0
         print(f'Total calculation time: {round(t1/60, 2)} minutes')
 
-        with h5py.File(f'{cnst.H5OUT_DIR}/pixel_stats/r{args.run:04}_pixel_stats.h5', 'w') as h5out:
+        with paths.open_h5('pixel_stats', args.run, mode='w') as h5out:
             h5out['/calc_time_min'] = round(t1/60, 2)
 
             h5out['/mean_im'] = run_mean_im

@@ -1,6 +1,6 @@
 import h5py
 import numpy as np
-import cnst
+import cnst, paths
 import argparse
 import extra_data
 import extra_geom
@@ -27,13 +27,9 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
     # ---- geometry and mask ----------------------------------------------------
-    geom = extra_geom.AGIPD_1MGeometry.from_crystfel_geom(cnst.GEOM_FILE)
+    geom = extra_geom.AGIPD_1MGeometry.from_crystfel_geom(paths.GEOM_FILE)
 
-    mask_file = f'{cnst.MASK_DIR}/r{args.run:04}_mask.h5'
-    if not os.path.exists(mask_file):
-        raise FileNotFoundError(f'Mask file not found: {mask_file}')
-
-    with h5py.File(mask_file, 'r') as f:
+    with paths.open_h5('mask', args.run, mode='r') as f:
         mask_panels = f['/panels_im'][()]
         mask_bars = f['/bars_im'][()]
         mask_old = f['/old_im'][()]
@@ -97,9 +93,9 @@ if __name__ == '__main__':
     worker_xgm = np.full(n_worker_trains_raw, np.nan)          # one XGM value per train
     worker_powders = np.full((n_worker_trains_raw, n_pulses_per_train, 256), np.nan, dtype=np.float32)
     worker_train_in_proc = np.zeros(n_worker_trains_raw, dtype=bool)
-    #worker_cell_id = np.full((n_worker_trains_raw, n_pulses_per_train), -1, dtype=np.int64)    # -1 where no proc data
-    #worker_pulse_id = np.full((n_worker_trains_raw, n_pulses_per_train), -1, dtype=np.int64)
+
     worker_qint = None
+
 
 
     if n_worker_trains_raw > 0:
@@ -118,15 +114,6 @@ if __name__ == '__main__':
                     stack = extra_data.stack_detector_data(train_data_proc, 'image.data')  # pulses, modules, fast scan, slow scan
                     worker_train_in_proc[i_train] = True
 
-                    # cell and pulse IDs are per pulse, the same for every module: read module 0
-                    #module_src = next(iter(train_data_proc))
-                    #cell = np.asarray(train_data_proc[module_src]['image.cellId']).ravel()
-                    #pulse_ids = np.asarray(train_data_proc[module_src]['image.pulseId']).ravel()
-                    #if cell.size != n_pulses_per_train or pulse_ids.size != n_pulses_per_train:
-                    #    raise ValueError(f'Train {train_id}: {cell.size} cell IDs and {pulse_ids.size} pulse IDs, '
-                    #                     f'expected {n_pulses_per_train}.')
-                    #worker_cell_id[i_train, :] = cell
-                    #worker_pulse_id[i_train, :] = pulse_ids
 
                     pulse_inten = np.nanmean(np.where(bad_pixels, np.nan, stack), axis=(1, 2, 3))
                     worker_pulse_inten[i_train, :] = pulse_inten
@@ -165,8 +152,7 @@ if __name__ == '__main__':
         print(f'Worker {mpi_rank}: no trains assigned, contributing nothing.')
 
    # ---- each rank writes its own powder block -------------------------------
-    rank_path = f'{cnst.PULSE_STATS_DIR}/r{args.run:04}_pulse_stats_rank{mpi_rank:03}.h5'
-    with h5py.File(rank_path, 'w') as h5rank:
+    with paths.open_h5('pulse_stats', args.run, suffix=f'rank{mpi_rank:03}', mode='w') as h5rank:
         h5rank['/powders'] = worker_powders
         h5rank['/train_ids'] = worker_raw_train_ids
 
@@ -175,8 +161,6 @@ if __name__ == '__main__':
     run_xgm_gathered = mpi_comm.gather(worker_xgm, root=0)
     run_train_in_proc_gathered = mpi_comm.gather(worker_train_in_proc, root=0)
     qint_gathered = mpi_comm.gather(worker_qint, root=0)
-    #run_cell_id_gathered = mpi_comm.gather(worker_cell_id, root=0)
-    #run_pulse_id_gathered = mpi_comm.gather(worker_pulse_id, root=0)
 
     mpi_comm.Barrier()          # make sure every rank file is closed before rank 0 finishes
 
@@ -194,7 +178,7 @@ if __name__ == '__main__':
         t1 = time.perf_counter() - t0
         print(f'Total calculation time: {round(t1/60, 2)} minutes')
 
-        with h5py.File(f'{cnst.PULSE_STATS_DIR}/r{args.run:04}_pulse_stats.h5', 'w') as h5out:
+        with paths.open_h5('pulse_stats', args.run, mode='w') as h5out:
 
             h5out['/calc_time_min'] = round(t1/60, 2)
 
